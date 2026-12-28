@@ -25,7 +25,7 @@ if(OpenMP_FOUND)
 	set(CMAKE_REQUIRED_LIBRARIES OpenMP::OpenMP_CXX)
 
 	# Invoke check_cxx_source_compiles function with code sinppet and save res
-	check_cxx_sources_compiles("${_snippet}" omp_taskloop_test_2)
+	check_cxx_source_compiles("${_snippet}" omp_taskloop_test_2)
 
 	# Unset the variables defined before calling check_cxx_source_compiles
 	unset(CMAKE_REQUIRED_LIBRARIES)

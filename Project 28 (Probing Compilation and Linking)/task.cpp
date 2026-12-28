@@ -31,6 +31,9 @@ void parallel_work()
 }
 
 int main() {
+//parallel starts the team, single lets one thread make the tasks for all of them
+#pragma omp parallel
+#pragma omp single
     parallel_work();
     return 0;
 }
